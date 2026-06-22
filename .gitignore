@@ -1,0 +1,24 @@
+# Environment files
+.env
+.env.deploy
+.env.prod
+
+# Composer
+/vendor/
+auth.json
+
+# Node / Vite
+node_modules/
+public/build/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+/var/

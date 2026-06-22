@@ -1,0 +1,26 @@
+<article class="product-card">
+    <div class="product-card__media">
+        <img
+            src="{{ product.image }}"
+            alt="{{ product.title }}"
+            loading="lazy"
+            decoding="async"
+        >
+        <span class="product-card__category">{{ product.category }}</span>
+    </div>
+
+    <div class="product-card__body">
+        <div>
+            <span class="muted">{{ product.brand }}</span>
+            <h3>{{ product.title }}</h3>
+            <p>{{ product.description }}</p>
+        </div>
+
+        <div class="product-card__meta">
+            <strong>{{ product.price|money }}</strong>
+            <span>{{ product.ratingRate|rating }} · {{ product.ratingCount }} reviews</span>
+        </div>
+
+        {% include 'components/product/counter-island.html.twig' with { product: product } only %}
+    </div>
+</article>
